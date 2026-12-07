@@ -7,7 +7,8 @@ import net.minestom.server.dialog.DialogAfterAction;
 import net.minestom.server.dialog.DialogMetadata;
 import net.minestom.server.registry.HolderSet;
 import net.minestom.server.registry.RegistryKey;
-import net.minestom.server.registry.RegistryTag;
+import net.minestom.server.registry.Holder;
+import net.minestom.server.utils.Either;
 import net.onelitefeather.pica.dialog.DialogTemplate;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -26,6 +27,11 @@ class ListDialogTest {
     private static final Key KEY = Key.key("test_key");
     private static final Key FIRST = Key.key("test:first");
     private static final Key SECOND = Key.key("test:second");
+
+    private static List<Holder<Dialog>> directHolders(HolderSet<Dialog> set) {
+        Either.Right<?, List<Holder<Dialog>>> right = assertInstanceOf(Either.Right.class, set.unwrap());
+        return right.value();
+    }
 
     private static Dialog notice() {
         DialogMetadata metadata = new DialogMetadata(
@@ -96,10 +102,8 @@ class ListDialogTest {
         assertEquals(KEY, template.key());
 
         Dialog.DialogList dialog = ((DialogListing) builder).buildDialog();
-        assertInstanceOf(RegistryTag.class, dialog.dialogs());
-        RegistryTag<Dialog> tag = (RegistryTag<Dialog>) dialog.dialogs();
-        assertTrue(tag.contains(RegistryKey.of(FIRST)));
-        assertTrue(tag.contains(RegistryKey.of(SECOND)));
+        List<Holder<Dialog>> holders = directHolders(dialog.dialogs());
+        assertEquals(List.of(RegistryKey.of(FIRST), RegistryKey.of(SECOND)), holders);
         assertNull(dialog.exitAction());
         assertEquals(2, dialog.columns());
         assertEquals(150, dialog.buttonWidth());
@@ -117,9 +121,9 @@ class ListDialogTest {
                 .buttonWidth(200);
 
         Dialog.DialogList dialog = ((DialogListing) builder).buildDialog();
-        HolderSet.Direct<?> direct = assertInstanceOf(HolderSet.Direct.class, dialog.dialogs());
-        assertEquals(1, direct.values().size());
-        assertEquals(listed, direct.values().getFirst());
+        List<Holder<Dialog>> holders = directHolders(dialog.dialogs());
+        assertEquals(1, holders.size());
+        assertEquals(listed, holders.getFirst());
         assertNotNull(dialog.exitAction());
         assertEquals(3, dialog.columns());
         assertEquals(200, dialog.buttonWidth());

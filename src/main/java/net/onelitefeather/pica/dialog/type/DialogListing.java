@@ -4,7 +4,6 @@ import net.kyori.adventure.key.Key;
 import net.minestom.server.dialog.Dialog;
 import net.minestom.server.registry.HolderSet;
 import net.minestom.server.registry.RegistryKey;
-import net.minestom.server.registry.RegistryTag;
 import net.onelitefeather.pica.dialog.DialogConstants;
 import net.onelitefeather.pica.dialog.DialogTemplate;
 import net.onelitefeather.pica.dialog.action.ActionButton;
@@ -127,8 +126,8 @@ public final class DialogListing implements ListDialog {
             throw new IllegalStateException("A dialog list can not mix inline dialogs and registry keys");
         }
         HolderSet<Dialog> holders = this.dialogs.isEmpty()
-                ? RegistryTag.direct(this.dialogKeys)
-                : new HolderSet.Direct<>(this.dialogs);
+                ? HolderSet.direct(this.dialogKeys)
+                : HolderSet.direct(this.dialogs);
         return new Dialog.DialogList(
                 dialogMeta.build(),
                 holders,
