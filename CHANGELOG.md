@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.8](https://github.com/OneLiteFeatherNET/pica/compare/0.1.7...0.1.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:cyano to v0.7.9 ([#71](https://github.com/OneLiteFeatherNET/pica/issues/71)) ([4b25f2c](https://github.com/OneLiteFeatherNET/pica/commit/4b25f2c49a97466371d2e36bec67375770856e34))
+* **deps:** update minestom to 2026.12.05a and adapt to new HolderSet api ([c34efd8](https://github.com/OneLiteFeatherNET/pica/commit/c34efd80763c991e4196c27b08331badef164205))
+
 ## [0.1.7](https://github.com/OneLiteFeatherNET/pica/compare/0.1.6...0.1.7) (2026-11-26)
 
 
