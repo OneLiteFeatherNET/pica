@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.2.0](https://github.com/OneLiteFeatherNET/pica/compare/0.1.8...0.2.0) (2026-12-07)
+
+
+### Features
+
+* **deps:** update minestom to 2026.12.07a-26.3 ([b0480b6](https://github.com/OneLiteFeatherNET/pica/commit/b0480b62b1c5a27ef423839fb17d39d3035abea1))
+
+
+### Bug Fixes
+
+* **deps:** update cyano to 0.8.0 ([9235468](https://github.com/OneLiteFeatherNET/pica/commit/9235468f813ca23c07b949f022d41f0fc167799c))
+
+
+### Miscellaneous Chores
+
+* release 0.2.0 ([ed64292](https://github.com/OneLiteFeatherNET/pica/commit/ed642928987d4d756ddb15ae727f4a09a38dec4f))
+
 ## [0.1.8](https://github.com/OneLiteFeatherNET/pica/compare/0.1.7...0.1.8) (2026-12-07)
 
 

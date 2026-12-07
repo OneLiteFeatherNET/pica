@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "net.onelitefeather"
-version = "0.1.8" //x-release-please-version
+version = "0.2.0" //x-release-please-version
 
 java {
     toolchain {
