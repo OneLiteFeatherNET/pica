@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/OneLiteFeatherNET/pica/compare/0.2.1...0.2.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:cyano to v0.8.1 ([#75](https://github.com/OneLiteFeatherNET/pica/issues/75)) ([a53effd](https://github.com/OneLiteFeatherNET/pica/commit/a53effd6f98e3307e9089b24d20462f151b9f50f))
+
 ## [0.2.1](https://github.com/OneLiteFeatherNET/pica/compare/0.2.0...0.2.1) (2026-12-08)
 
 
