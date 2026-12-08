@@ -10,7 +10,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            version("minestom", "2026.12.07a-26.3")
+            version("minestom", "2026.12.07b-26.3")
             version("junit", "6.1.3")
             version("cyano", "0.8.0")
 
