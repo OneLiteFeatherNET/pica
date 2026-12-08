@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/OneLiteFeatherNET/pica/compare/0.2.0...0.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.minestom:minestom to v2026.12.07b-26.3 ([#73](https://github.com/OneLiteFeatherNET/pica/issues/73)) ([757ab53](https://github.com/OneLiteFeatherNET/pica/commit/757ab538554e8a0de9b7c8f6f60ec2132d6f471b))
+
 ## [0.2.0](https://github.com/OneLiteFeatherNET/pica/compare/0.1.8...0.2.0) (2026-12-07)
 
 
