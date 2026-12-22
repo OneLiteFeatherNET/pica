@@ -6,7 +6,12 @@
   ],
   "packageRules": [
     {
-      "description": "Minestom: Wechsel der Minecraft-Version (z.B. -26.3 -> -26.4) als feat committen",
+      "description": "Minestom: the letter suffix (a, b, ...) is parsed as a prerelease by the regex versioning, without this updates with a new date are dropped",
+      "matchPackageNames": ["net.minestom:minestom"],
+      "ignoreUnstable": false
+    },
+    {
+      "description": "Minestom: commit Minecraft version changes (e.g. -26.3 -> -26.4) as feat",
       "matchPackageNames": ["net.minestom:minestom"],
       "matchJsonata": [
         "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
