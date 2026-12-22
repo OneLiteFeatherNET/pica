@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.0](https://github.com/OneLiteFeatherNET/pica/compare/0.2.2...0.3.0) (2026-12-22)
+
+
+### Features
+
+* **deps:** update dependency net.minestom:minestom to v2026.12.08a-26.4 ([#80](https://github.com/OneLiteFeatherNET/pica/issues/80)) ([4d1a4ad](https://github.com/OneLiteFeatherNET/pica/commit/4d1a4ad32180fca8c1c11fb7a995b16124a9f983))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.minestom:minestom to v2026.12.14a-26.4 ([#81](https://github.com/OneLiteFeatherNET/pica/issues/81)) ([4a9724d](https://github.com/OneLiteFeatherNET/pica/commit/4a9724d0bc502c7b2b3d21b49a4fa09ea5d58f70))
+* **deps:** update dependency net.minestom:minestom to v2026.12.17a-26.4.1 ([#82](https://github.com/OneLiteFeatherNET/pica/issues/82)) ([a32388f](https://github.com/OneLiteFeatherNET/pica/commit/a32388fad54543d5a0b5f03b101fdfbf4194478d))
+* **deps:** update dependency net.onelitefeather:cyano to v0.9.0 ([#78](https://github.com/OneLiteFeatherNET/pica/issues/78)) ([043d45f](https://github.com/OneLiteFeatherNET/pica/commit/043d45fcb21c3fffd61f0f693bd997050d59b3d7))
+
 ## [0.2.2](https://github.com/OneLiteFeatherNET/pica/compare/0.2.1...0.2.2) (2026-12-08)
 
 
