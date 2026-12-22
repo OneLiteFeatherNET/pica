@@ -11,10 +11,10 @@
       "ignoreUnstable": false
     },
     {
-      "description": "Minestom: commit Minecraft version changes (e.g. -26.3 -> -26.4) as feat",
+      "description": "Minestom: commit Minecraft major/minor changes (e.g. -26.4 -> -26.5) as feat, Minecraft patches stay fix",
       "matchPackageNames": ["net.minestom:minestom"],
       "matchJsonata": [
-        "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
+        "$join($split($substringAfter(currentValue, '-'), /\\./)[[0..1]], '.') != $join($split($substringAfter(newValue, '-'), /\\./)[[0..1]], '.')"
       ],
       "semanticCommitType": "feat",
       "groupName": null
